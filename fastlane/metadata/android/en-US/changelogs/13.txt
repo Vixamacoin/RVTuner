@@ -1,0 +1,3 @@
+• New: Standard tuning (A440) choice in settings, for most players. Roger's easier tuning (high E 315.63 Hz) is still the default and unchanged.
+• Tuner targets, chord names, string buttons and reference tone all follow the tuning you pick. Remembered between opens.
+• Capo mode, talking chord names, mascot and voice rejection work the same in both tunings.

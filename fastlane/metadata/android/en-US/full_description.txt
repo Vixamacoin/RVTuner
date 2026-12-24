@@ -1,0 +1,17 @@
+RVTuner is a guitar tuner that talks. Pluck one string and it shows the note, the cents flat or sharp, and a needle with red/green lights — green and a beep when you are in tune. Strum a full chord and it pops up the chord name in big writing and says it out loud: "A minor", "C major", "G major".
+
+Made by Roger Vixama, a beginner, for beginners. No accounts, no premium anything, and it works fully offline.
+
+Features:
+• Talking chord detector: strum a full chord, hear and see its name (can be turned off for written name only)
+• Capo mode (Off / 1 / 2 / 3 / 4): chords are named by the shape you hold — A minor shape with capo 2 still says "A minor" — and tuning targets move up with the capo
+• Standard tuning (A440) by default for most players, or Roger's easier tuning (high E 315.63 Hz, about 75 cents below standard, all strings matched) for steel strings that feel too tight
+• Steel or nylon strings: a setting for acoustic (steel, the default) or classical (nylon) guitar, so listening matches your strings
+• Strings-only listening: talking, singing, TV and room noise are filtered out, so the needle only moves for a real string and chords are only named for a real strum
+• Auto string detection or tap a string; chromatic mode for any note
+• Stereo reference tone for each string
+• In-tune beep, red/green meter lights, and a friendly mascot who strums along and bounces when your chord is named (can be hidden)
+
+Privacy: RVTuner uses the microphone only to hear your guitar, on the device, in the moment. Nothing is recorded, stored, or sent anywhere. The app has no internet permission and no trackers. The only permission it asks for is the microphone.
+
+Made by Roger Vixama. Sponsored by Primeflex Services LLC.

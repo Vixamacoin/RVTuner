@@ -1,0 +1,10 @@
+# Signing material: never publish. F-Droid signs its own build.
+rvtuner.keystore
+.keystore-pass
+*.keystore
+*.jks
+# Build output
+build/
+*.apk
+*.idsig
+*.aab

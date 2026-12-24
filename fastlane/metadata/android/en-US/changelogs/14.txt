@@ -1,0 +1,4 @@
+• New users now start in standard tuning (A440). Existing users keep their tuning — nobody's guitar is retargeted by updating. Roger's easier tuning is still one switch away in settings.
+• New Steel / Nylon strings setting (default steel): nylon turns listening softer and warmer for classical guitar. Talking and room noise are still filtered out in both.
+• About section in settings: Made by Roger Vixama, sponsored by Primeflex Services LLC.
+• RVTuner is now free and open source under GPL-3.0, on its way to F-Droid.

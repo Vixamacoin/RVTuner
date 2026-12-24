@@ -1,0 +1,43 @@
+# DRAFT F-Droid (fdroiddata) recipe for RVTuner — NOT submitted.
+# License decided by Roger Dec 23, 2026: GPL-3.0.
+# Public source repo: https://github.com/Vixamacoin/RVTuner
+# Store text/icon/changelog live in fastlane/metadata/android/en-US/
+# in the source repo, which F-Droid reads automatically.
+
+Categories:
+  - Multimedia
+License: GPL-3.0-only
+AuthorName: Roger Vixama
+SourceCode: https://github.com/Vixamacoin/RVTuner
+IssueTracker: https://github.com/Vixamacoin/RVTuner/issues
+
+AutoName: RVTuner
+
+RepoType: git
+Repo: https://github.com/Vixamacoin/RVTuner.git
+
+Builds:
+  - versionName: '2.7'
+    versionCode: 14
+    commit: v2.7
+    output: unsigned.apk
+    build:
+      - RVTUNER_UNSIGNED=1 ./build-apk.sh unsigned.apk
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+
+# Notes for the F-Droid reviewer (from the prep work, Dec 23, 2026):
+# - Pure Java, no Gradle, no third-party libraries: build-apk.sh uses
+#   aapt2 + javac + d8 + zipalign from SDK platform 34 / build-tools
+#   34.0.0, JDK 17. RVTUNER_UNSIGNED=1 builds unsigned; F-Droid signs.
+# - Only permission: RECORD_AUDIO. No internet, no trackers, no ads.
+# - Mascot image is an anime portrait of the author (Roger Vixama),
+#   made from his own picture with his approval, GPL-3.0 with the app
+#   (see NOTICE). Store icon is derived from it.
+# - Author credit: "Made by Roger Vixama" in settings About and in
+#   the store description. "Sponsored by Primeflex Services LLC" is
+#   a static plain-text sponsor credit on screen and in the
+#   description; no link, no ad network, no tracking, no data
+#   collection. Flagged for the reviewer: we believe no anti-feature
+#   applies, but confirm at submission.
